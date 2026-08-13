@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #FAF7F0;
+    color: #1C1E21;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, .font-serif {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Bespoke Heritage Typography & Multi-Plane Composition */
+.font-display {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+/* Physical luxury menu dot leaders */
+.menu-leader {
+  flex: 1;
+  border-bottom: 1px dotted rgba(28, 30, 33, 0.2);
+  margin: 0 16px;
+  height: 1em;
+}
+
+/* Arch-inspired Deccani frame crop */
+.arch-crop {
+  border-top-left-radius: 180px;
+  border-top-right-radius: 180px;
+}
+
+/* Rich Warm Ambient Glow & Texture Gradients */
+.bg-deccan-maroon-rich {
+  background-color: #2E151A;
+  background-image: 
+    radial-gradient(circle at 20% 20%, rgba(168, 140, 75, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(158, 71, 49, 0.2) 0%, transparent 60%);
+}
+
+.bg-deccan-green-rich {
+  background-color: #12291D;
+  background-image: 
+    radial-gradient(circle at 50% 0%, rgba(168, 140, 75, 0.18) 0%, transparent 65%),
+    radial-gradient(circle at 90% 90%, rgba(20, 50, 35, 0.8) 0%, transparent 50%);
+}
+
+.bg-parchment-texture {
+  background-color: #FAF7F0;
+  background-image: radial-gradient(rgba(168, 140, 75, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.bg-warm-ivory-glow {
+  background-color: #F3ECE1;
+  background-image: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.6) 0%, transparent 100%);
+}
+
+/* Gold/Brass foil border glow */
+.border-gold-glow {
+  border-color: rgba(168, 140, 75, 0.4);
+  box-shadow: 0 0 15px rgba(168, 140, 75, 0.08);
+}
+
+/* Atmospheric Hero Vignette */
+.hero-vignette {
+  background: radial-gradient(ellipse at center, rgba(22, 24, 26, 0.2) 0%, rgba(22, 24, 26, 0.85) 100%);
+}
+
+/* Text Masking & Overlap */
+.text-stroke-subtle {
+  -webkit-text-stroke: 1px rgba(250, 247, 240, 0.3);
+  color: transparent;
+}
+
+/* Smooth Typography & Reveal Animations */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slowZoom {
+  0% {
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1.0);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slow-zoom {
+  animation: slowZoom 14s ease-out forwards;
+}
+
+.animate-glow-pulse {
+  animation: pulseGlow 5s ease-in-out infinite;
+}
+
+/* Hide scrollbars for clean presentation */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom minimal scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF7F0;
+}
+::-webkit-scrollbar-thumb {
+  background: #C4B9A5;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #12291D;
+}
