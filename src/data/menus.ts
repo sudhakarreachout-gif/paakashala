@@ -35,7 +35,7 @@ export const SIGNATURE_DISHES: MenuItem[] = [
     diet: 'non-veg',
     description: 'Long-grain fragrant basmati rice, tender spiced mutton marinated in yoghurt and raw papaya, slow-cooked sealed with dough (dum) over hot coals.',
     tags: ['Signature', 'Royal Nizami', 'Wedding Classic'],
-    image: '/images/dum_biryani_plated.png',
+    image: '/images/deccan_biryani_editorial.png',
     isSignature: true,
     occasions: ['Weddings', 'Nikah', 'Walima', 'Receptions', 'Grand Celebrations']
   },
@@ -61,7 +61,7 @@ export const SIGNATURE_DISHES: MenuItem[] = [
     diet: 'veg',
     description: 'Authentic banana leaf feast featuring Mudda Pappu, Mamidikaya Pappu, Pachi Pulusu, Gutti Vankaya, Garelu, Pulihora, and fresh homemade ghee.',
     tags: ['Heritage', 'Banana Leaf', 'Traditional Feast'],
-    image: '/images/telangana_traditional_feast.png',
+    image: '/images/telangana_banana_leaf_feast.png',
     isSignature: true,
     occasions: ['Telugu Weddings', 'Engagements', 'Housewarmings', 'Half-Saree Ceremony']
   },
@@ -115,7 +115,7 @@ export const FULL_MENU_DATABASE: MenuItem[] = [
     diet: 'non-veg',
     description: 'Fragrant saffron basmati rice layered with juicy chicken, green herbs, fried onions, and authentic spices cooked under sealed dum.',
     tags: ['Hyderabadi', 'Must Have'],
-    image: '/images/dum_biryani_plated.png',
+    image: '/images/deccan_biryani_editorial.png',
     occasions: ['Weddings', 'Receptions', 'Birthdays']
   },
   {
@@ -126,7 +126,7 @@ export const FULL_MENU_DATABASE: MenuItem[] = [
     diet: 'veg',
     description: 'Premium Kashmiri saffron-infused basmati rice with farm-fresh vegetables, paneer, mint, and toasted dry fruits.',
     tags: ['Vegetarian', 'Saffron Special'],
-    image: '/images/dum_biryani_plated.png',
+    image: '/images/deccan_biryani_editorial.png',
     occasions: ['Vegetarian Weddings', 'Engagements', 'Family Gatherings']
   },
   {
@@ -137,7 +137,7 @@ export const FULL_MENU_DATABASE: MenuItem[] = [
     diet: 'veg',
     description: 'Large roasted green chillies cooked in a rich, tangy gravy of peanuts, sesame seeds, coconut, and tamarind.',
     tags: ['Essential Side', 'Hyderabadi'],
-    image: '/images/dum_biryani_plated.png',
+    image: '/images/deccan_biryani_editorial.png',
     occasions: ['Biryani Side', 'All Banquets']
   },
   {
@@ -148,7 +148,7 @@ export const FULL_MENU_DATABASE: MenuItem[] = [
     diet: 'veg',
     description: 'Small tender brinjal slit and simmered in an aromatic roasted spice and coconut gravy.',
     tags: ['Heritage', 'Vegetarian'],
-    image: '/images/telangana_traditional_feast.png',
+    image: '/images/telangana_dishes_close.png',
     occasions: ['Biryani Side', 'Traditional Lunch']
   },
   {
@@ -159,7 +159,7 @@ export const FULL_MENU_DATABASE: MenuItem[] = [
     diet: 'non-veg',
     description: 'Succulent lamb strips marinated overnight and seared on a heated granite stone slab.',
     tags: ['Royal Starter', 'Live Special'],
-    image: '/images/chef_craft_spices.png',
+    image: '/images/chef_dum_seal_craft.png',
     occasions: ['Sangeet', 'VIP Receptions']
   },
   {
@@ -170,7 +170,7 @@ export const FULL_MENU_DATABASE: MenuItem[] = [
     diet: 'non-veg',
     description: 'Square flaky savory pastry filled with spiced minced lamb or potatoes, served piping hot.',
     tags: ['Traditional Starter', 'Hyderabadi'],
-    image: '/images/chef_craft_spices.png',
+    image: '/images/chef_dum_seal_craft.png',
     occasions: ['Nikah High Tea', 'Mehendi']
   },
   {
@@ -195,7 +195,7 @@ export const FULL_MENU_DATABASE: MenuItem[] = [
     diet: 'veg',
     description: 'Uncooked roasted tamarind extract tempered with charred green chillies, onions, coriander, and sesame powder.',
     tags: ['Telangana Roots', 'Authentic'],
-    image: '/images/telangana_traditional_feast.png',
+    image: '/images/telangana_banana_leaf_feast.png',
     occasions: ['Telugu Wedding Lunch', 'Housewarming']
   },
   {
@@ -207,7 +207,7 @@ export const FULL_MENU_DATABASE: MenuItem[] = [
     diet: 'veg',
     description: 'Thick creamy yellow toor dal cooked to perfection, served with steaming rice and aromatic buffalo ghee.',
     tags: ['Comfort Food', 'Wedding Essential'],
-    image: '/images/telangana_traditional_feast.png',
+    image: '/images/telangana_banana_leaf_feast.png',
     occasions: ['Pelli Bhojanam', 'Namakaranam', 'Upanayanam']
   },
   {
@@ -219,7 +219,7 @@ export const FULL_MENU_DATABASE: MenuItem[] = [
     diet: 'non-veg',
     description: 'Fiery tender mutton curry cooked with sorrel leaves (gongura), garlic, and hand-pounded spices.',
     tags: ['Regional Specialty', 'Telangana'],
-    image: '/images/telangana_traditional_feast.png',
+    image: '/images/telangana_dishes_close.png',
     occasions: ['Grand Dinner', 'Non-Veg Receptions']
   },
   {
@@ -231,7 +231,7 @@ export const FULL_MENU_DATABASE: MenuItem[] = [
     diet: 'veg',
     description: 'Stuffed small eggplants with roasted peanut, sesame, and coriander seed paste cooked on low flame.',
     tags: ['Heritage Dish', 'Veg Feast'],
-    image: '/images/telangana_traditional_feast.png',
+    image: '/images/telangana_dishes_close.png',
     occasions: ['Traditional Wedding Lunch', 'Festive Feast']
   },
   {
@@ -255,7 +255,7 @@ export const FULL_MENU_DATABASE: MenuItem[] = [
     diet: 'veg',
     description: 'Crispy rice flour pan-pancake spiced with chana dal, peanuts, and sesame seeds alongside fresh lentil garelu.',
     tags: ['Snack Classic', 'Heritage'],
-    image: '/images/telangana_traditional_feast.png',
+    image: '/images/telangana_banana_leaf_feast.png',
     occasions: ['High Tea', 'Mehendi', 'Haldi']
   },
 
@@ -291,7 +291,7 @@ export const FEATURED_FEAST_EXPERIENCES: FeastMenu[] = [
     subTitle: 'తెలంగాణ సుందర వైభవం',
     cuisineType: 'Traditional Telangana & Telugu Heritage',
     description: 'A deeply sacred, authentic banana-leaf dining ritual that honors timeless wedding customs with handcrafted ghee dishes, regional pickles, and festive sweets.',
-    bannerImage: '/images/telangana_traditional_feast.png',
+    bannerImage: '/images/telangana_banana_leaf_feast.png',
     courses: [
       {
         categoryName: 'WELCOME DRINKS',

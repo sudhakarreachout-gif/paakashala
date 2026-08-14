@@ -20,7 +20,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     id: 'gal-2',
     title: 'Telangana Traditional Banana Leaf Spread',
     category: 'traditions',
-    image: '/images/telangana_traditional_feast.png',
+    image: '/images/telangana_banana_leaf_feast.png',
     caption: 'Authentic Telugu Pelli feast served on fresh green banana leaves with homemade ghee and pickles.',
     aspectRatio: 'vertical'
   },
@@ -28,7 +28,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     id: 'gal-3',
     title: 'Plated Hyderabadi Dum Biryani',
     category: 'food',
-    image: '/images/dum_biryani_plated.png',
+    image: '/images/deccan_biryani_editorial.png',
     caption: 'Fragrant saffron rice, juicy mutton piece, barista onions and Mirchi Ka Salan.',
     aspectRatio: 'square'
   },
@@ -52,7 +52,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     id: 'gal-6',
     title: 'Culinary Craft & Spices',
     category: 'food',
-    image: '/images/chef_craft_spices.png',
+    image: '/images/chef_dum_seal_craft.png',
     caption: 'Master chef garnishing hand-pounded spices, mint, and saffron before coal sealing.',
     aspectRatio: 'vertical'
   },

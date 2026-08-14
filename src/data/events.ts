@@ -6,6 +6,7 @@ export interface EventCategory {
   description: string;
   guestRange: string;
   heroImage: string;
+  focalPoint?: string;
   highlights: string[];
   recommendedCuisines: string[];
   timeline?: {
@@ -23,7 +24,8 @@ export const EVENT_CATEGORIES: EventCategory[] = [
     tagline: 'Where legendary celebrations begin with timeless feasts.',
     description: 'From grand Telugu Pelli traditional lunches on fresh banana leaves to opulent royal Hyderabadi Nikah & Walima banquets, we curate dining experiences that guest generations remember.',
     guestRange: '250 – 5,000+ Guests',
-    heroImage: '/images/hero_hyderabad_feast.png',
+    heroImage: '/images/wedding_catering_banquet.png',
+    focalPoint: 'center 40%',
     highlights: [
       'Bespoke multi-day wedding menu planning',
       'Live cooking stations & artisanal counters',
@@ -63,6 +65,7 @@ export const EVENT_CATEGORIES: EventCategory[] = [
     description: 'Whether celebrating a child’s milestone 1st birthday, a joyous 50th jubilee, or a golden wedding anniversary, we elevate home and banquet celebrations with customized live counters and fresh regional delicacies.',
     guestRange: '50 – 500 Guests',
     heroImage: '/images/live_counter_dosa.png',
+    focalPoint: 'center 30%',
     highlights: [
       'Customized kid-friendly & adult gourmet live counters',
       'Mini Biryani & slider stations',
@@ -78,7 +81,8 @@ export const EVENT_CATEGORIES: EventCategory[] = [
     tagline: 'Honoring heritage, rituals, and sacred family milestones.',
     description: 'Dedicated catering for Gruhapravesham (Housewarming), Namakaranam (Naming Ceremony), Upanayanam (Thread Ceremony), and festive Pujas. Strictly traditional, pure, and prepared with reverent hygiene.',
     guestRange: '75 – 800 Guests',
-    heroImage: '/images/telangana_traditional_feast.png',
+    heroImage: '/images/traditional_puja_feast.png',
+    focalPoint: 'center 35%',
     highlights: [
       'Pure Satvik vegetarian options without garlic/onion on request',
       'Traditional banana leaf service with trained waiters',
@@ -94,7 +98,8 @@ export const EVENT_CATEGORIES: EventCategory[] = [
     tagline: 'Precision execution for high-profile business hospitality.',
     description: 'Impeccable catering for corporate annual galas, executive board lunches, product launches, and international delegate dinners in Hyderabad’s tech and business hubs.',
     guestRange: '100 – 2,000 Guests',
-    heroImage: '/images/chef_craft_spices.png',
+    heroImage: '/images/chef_dum_seal_craft.png',
+    focalPoint: 'center 25%',
     highlights: [
       'Prompt, discreet executive butler service',
       'Pre-portioned individual gourmet plating or luxury buffet',

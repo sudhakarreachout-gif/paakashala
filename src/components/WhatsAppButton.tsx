@@ -18,7 +18,7 @@ export const WhatsAppButton: React.FC = () => {
       href={getWhatsAppLink()}
       target="_blank"
       rel="noopener noreferrer"
-      className="fixed bottom-20 right-5 sm:bottom-8 sm:right-8 z-40 bg-[#12291D] text-[#FAF7F0] hover:bg-[#193828] p-3 sm:px-4 sm:py-3 shadow-2xl flex items-center space-x-2 transition-all duration-300 transform hover:scale-105 border border-[#A88C4B]/40"
+      className="fixed bottom-20 right-5 sm:bottom-8 sm:right-8 z-40 bg-[#102A1D] text-[#F4EFE4] hover:bg-[#163827] p-3 sm:px-4 sm:py-3 shadow-2xl flex items-center space-x-2 transition-all duration-300 transform hover:scale-105 border border-[#A88952]/50 rounded-xs"
       aria-label="Connect on WhatsApp"
     >
       <MessageCircle className="w-4 h-4 fill-current text-[#25D366]" />
@@ -26,7 +26,7 @@ export const WhatsAppButton: React.FC = () => {
         Plan Your Feast
       </span>
       {selectedItems.length > 0 && (
-        <span className="bg-[#9E4731] text-white text-[9px] font-bold px-1.5 py-0.5 rounded-xs">
+        <span className="bg-[#A88952] text-[#111315] text-[9px] font-bold px-1.5 py-0.5 rounded-xs">
           {selectedItems.length}
         </span>
       )}

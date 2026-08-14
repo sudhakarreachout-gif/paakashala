@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { X, Check, ArrowRight, ArrowLeft, MessageCircle } from 'lucide-react';
 import { useEnquiry } from '../context/EnquiryContext';
 
-
 export const EnquiryModal: React.FC = () => {
   const { isEnquiryModalOpen, closeEnquiryModal, selectedItems, removeItem } = useEnquiry();
 
@@ -88,16 +87,16 @@ export const EnquiryModal: React.FC = () => {
   };
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-[#1C1E21]/70 backdrop-blur-xs flex items-center justify-center p-4 sm:p-6 animate-fade-in">
-      <div className="relative w-full max-w-3xl bg-[#FAF7F0] border border-[#E2D9C5] text-[#1C1E21] shadow-2xl overflow-hidden my-8">
+    <div className="fixed inset-0 z-50 overflow-y-auto bg-[#151513]/80 backdrop-blur-xs flex items-center justify-center p-4 sm:p-6 animate-fade-in">
+      <div className="relative w-full max-w-3xl bg-[#F5F0E6] border border-[#151513]/15 text-[#151513] shadow-2xl overflow-hidden my-8 rounded-xs">
         
         {/* Header Bar */}
-        <div className="flex items-center justify-between p-6 border-b border-[#E2D9C5] bg-[#F3ECE1]">
+        <div className="flex items-center justify-between p-6 border-b border-[#151513]/15 bg-[#E8DDC9]/50">
           <div>
-            <span className="text-[10px] font-sans font-semibold tracking-widest text-[#9E4731] uppercase block">
+            <span className="text-[10px] font-sans font-semibold tracking-widest text-[#A88A4A] uppercase block">
               PAAKASHALA CATERERS • PLAN YOUR FEAST
             </span>
-            <h2 className="font-serif text-2xl font-bold text-[#1C1E21]">
+            <h2 className="font-serif text-2xl font-bold text-[#151513]">
               {submitted ? 'Enquiry Confirmed' : `Step ${step} of 6 — ${
                 step === 1 ? 'Occasion' :
                 step === 2 ? 'Date & Schedule' :
@@ -109,7 +108,7 @@ export const EnquiryModal: React.FC = () => {
           </div>
           <button
             onClick={closeEnquiryModal}
-            className="p-2 text-[#1C1E21]/70 hover:text-[#9E4731] transition-colors"
+            className="p-2 text-[#151513]/70 hover:text-[#A88A4A] transition-colors"
           >
             <X className="w-6 h-6" />
           </button>
@@ -117,9 +116,9 @@ export const EnquiryModal: React.FC = () => {
 
         {/* Step Progress Bar */}
         {!submitted && (
-          <div className="w-full bg-[#E8E0D0] h-1">
+          <div className="w-full bg-[#E8DDC9] h-1">
             <div
-              className="bg-[#12291D] h-1 transition-all duration-500 ease-out"
+              className="bg-[#0B261C] h-1 transition-all duration-500 ease-out"
               style={{ width: `${(step / 6) * 100}%` }}
             />
           </div>
@@ -130,25 +129,25 @@ export const EnquiryModal: React.FC = () => {
           {submitted ? (
             /* Submission Confirmation Screen */
             <div className="text-center py-8 space-y-6 animate-fade-in">
-              <div className="w-16 h-16 bg-[#12291D]/10 border border-[#12291D] rounded-full flex items-center justify-center mx-auto text-[#12291D]">
+              <div className="w-16 h-16 bg-[#0B261C]/10 border border-[#0B261C] rounded-full flex items-center justify-center mx-auto text-[#0B261C]">
                 <Check className="w-8 h-8" />
               </div>
               <div className="space-y-2">
-                <h3 className="font-serif text-3xl font-bold text-[#1C1E21]">
+                <h3 className="font-serif text-3xl font-bold text-[#151513]">
                   Your feast has officially begun.
                 </h3>
-                <p className="text-sm text-[#1C1E21]/80 max-w-md mx-auto leading-relaxed font-sans">
-                  Thank you, <span className="text-[#9E4731] font-semibold">{fullName || 'Valued Guest'}</span>. Our culinary director will review your event details and reach out within 2 hours.
+                <p className="text-sm text-[#151513]/80 max-w-md mx-auto leading-relaxed font-sans font-light">
+                  Thank you, <span className="text-[#A88A4A] font-semibold">{fullName || 'Valued Guest'}</span>. Our culinary director will review your event details and reach out within 2 hours.
                 </p>
               </div>
 
               {/* Summary box */}
-              <div className="max-w-md mx-auto p-5 bg-[#F3ECE1] border border-[#E2D9C5] text-left text-xs space-y-2 text-[#1C1E21]/85">
-                <p><strong className="text-[#9E4731]">Event:</strong> {eventType}</p>
-                <p><strong className="text-[#9E4731]">Guests:</strong> {guestCount}</p>
-                <p><strong className="text-[#9E4731]">Style:</strong> {cuisineStyle}</p>
+              <div className="max-w-md mx-auto p-5 bg-[#E8DDC9]/50 border border-[#151513]/15 text-left text-xs space-y-2 text-[#151513]/85 rounded-xs">
+                <p><strong className="text-[#A88A4A]">Event:</strong> {eventType}</p>
+                <p><strong className="text-[#A88A4A]">Guests:</strong> {guestCount}</p>
+                <p><strong className="text-[#A88A4A]">Style:</strong> {cuisineStyle}</p>
                 {selectedItems.length > 0 && (
-                  <p><strong className="text-[#9E4731]">Selected Dishes ({selectedItems.length}):</strong> {selectedItems.map(i => i.name).join(', ')}</p>
+                  <p><strong className="text-[#A88A4A]">Selected Dishes ({selectedItems.length}):</strong> {selectedItems.map(i => i.name).join(', ')}</p>
                 )}
               </div>
 
@@ -158,14 +157,14 @@ export const EnquiryModal: React.FC = () => {
                   href={generateWhatsAppMessage()}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full sm:w-auto bg-[#12291D] hover:bg-[#193828] text-[#FAF7F0] font-semibold px-6 py-3.5 text-xs tracking-widest uppercase flex items-center justify-center transition-colors"
+                  className="w-full sm:w-auto bg-[#0B261C] hover:bg-[#123A2B] text-[#F5F0E6] font-semibold px-6 py-3.5 text-xs tracking-widest uppercase flex items-center justify-center transition-colors border border-[#A88A4A]/40 rounded-xs"
                 >
                   <MessageCircle className="w-4 h-4 mr-2" />
                   INSTANT WHATSAPP CONNECT
                 </a>
                 <button
                   onClick={closeEnquiryModal}
-                  className="w-full sm:w-auto border border-[#1C1E21] text-[#1C1E21] hover:bg-[#1C1E21] hover:text-[#FAF7F0] px-6 py-3.5 text-xs tracking-widest uppercase transition-colors font-semibold"
+                  className="w-full sm:w-auto border border-[#151513] text-[#151513] hover:bg-[#151513] hover:text-[#F5F0E6] px-6 py-3.5 text-xs tracking-widest uppercase transition-colors font-semibold rounded-xs"
                 >
                   BACK TO WEBSITE
                 </button>
@@ -176,7 +175,7 @@ export const EnquiryModal: React.FC = () => {
               {/* Step 1: Event Type */}
               {step === 1 && (
                 <div className="space-y-4 animate-fade-in">
-                  <h3 className="text-xs font-sans font-semibold text-[#9E4731] uppercase tracking-wider">
+                  <h3 className="text-xs font-sans font-semibold text-[#A88A4A] uppercase tracking-wider">
                     What celebration are you planning?
                   </h3>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -185,14 +184,14 @@ export const EnquiryModal: React.FC = () => {
                         type="button"
                         key={opt}
                         onClick={() => setEventType(opt)}
-                        className={`p-4 text-left border transition-all duration-300 flex items-center justify-between ${
+                        className={`p-4 text-left border transition-all duration-300 flex items-center justify-between rounded-xs ${
                           eventType === opt
-                            ? 'border-[#12291D] bg-[#12291D] text-[#FAF7F0] font-semibold'
-                            : 'border-[#E2D9C5] bg-[#F3ECE1]/60 text-[#1C1E21] hover:border-[#12291D]'
+                            ? 'border-[#0B261C] bg-[#0B261C] text-[#F5F0E6] font-semibold'
+                            : 'border-[#151513]/15 bg-[#E8DDC9]/40 text-[#151513] hover:border-[#0B261C]'
                         }`}
                       >
                         <span className="text-sm font-serif">{opt}</span>
-                        {eventType === opt && <Check className="w-4 h-4 text-[#FAF7F0]" />}
+                        {eventType === opt && <Check className="w-4 h-4 text-[#F5F0E6]" />}
                       </button>
                     ))}
                   </div>
@@ -202,20 +201,20 @@ export const EnquiryModal: React.FC = () => {
               {/* Step 2: Date */}
               {step === 2 && (
                 <div className="space-y-6 animate-fade-in">
-                  <h3 className="text-xs font-sans font-semibold text-[#9E4731] uppercase tracking-wider">
+                  <h3 className="text-xs font-sans font-semibold text-[#A88A4A] uppercase tracking-wider">
                     When is the event scheduled?
                   </h3>
                   <div className="space-y-4">
-                    <label className="block text-xs font-semibold text-[#1C1E21]/80 uppercase tracking-wider">
+                    <label className="block text-xs font-semibold text-[#151513]/80 uppercase tracking-wider">
                       Event Date (Approximate or Confirmed)
                     </label>
                     <input
                       type="date"
                       value={eventDate}
                       onChange={(e) => setEventDate(e.target.value)}
-                      className="w-full bg-[#FAF7F0] border border-[#E2D9C5] text-[#1C1E21] p-3 focus:border-[#12291D] focus:outline-none"
+                      className="w-full bg-[#F5F0E6] border border-[#151513]/15 text-[#151513] p-3 text-sm focus:border-[#0B261C] focus:outline-none rounded-xs"
                     />
-                    <p className="text-xs text-[#1C1E21]/60 italic font-serif">
+                    <p className="text-xs text-[#151513]/60 italic font-serif">
                       * If exact date is not finalized, select an estimated date.
                     </p>
                   </div>
@@ -225,7 +224,7 @@ export const EnquiryModal: React.FC = () => {
               {/* Step 3: Guest Count */}
               {step === 3 && (
                 <div className="space-y-4 animate-fade-in">
-                  <h3 className="text-xs font-sans font-semibold text-[#9E4731] uppercase tracking-wider">
+                  <h3 className="text-xs font-sans font-semibold text-[#A88A4A] uppercase tracking-wider">
                     How many guests are you expecting?
                   </h3>
                   <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
@@ -234,10 +233,10 @@ export const EnquiryModal: React.FC = () => {
                         type="button"
                         key={opt}
                         onClick={() => setGuestCount(opt)}
-                        className={`p-4 text-center border transition-all duration-300 ${
+                        className={`p-4 text-center border transition-all duration-300 rounded-xs ${
                           guestCount === opt
-                            ? 'border-[#12291D] bg-[#12291D] text-[#FAF7F0] font-semibold'
-                            : 'border-[#E2D9C5] bg-[#F3ECE1]/60 text-[#1C1E21] hover:border-[#12291D]'
+                            ? 'border-[#0B261C] bg-[#0B261C] text-[#F5F0E6] font-semibold'
+                            : 'border-[#151513]/15 bg-[#E8DDC9]/40 text-[#151513] hover:border-[#0B261C]'
                         }`}
                       >
                         <span className="text-sm font-serif block">{opt}</span>
@@ -250,7 +249,7 @@ export const EnquiryModal: React.FC = () => {
               {/* Step 4: Cuisine Style */}
               {step === 4 && (
                 <div className="space-y-4 animate-fade-in">
-                  <h3 className="text-xs font-sans font-semibold text-[#9E4731] uppercase tracking-wider">
+                  <h3 className="text-xs font-sans font-semibold text-[#A88A4A] uppercase tracking-wider">
                     Which culinary style fits your event best?
                   </h3>
                   <div className="space-y-2.5">
@@ -259,14 +258,14 @@ export const EnquiryModal: React.FC = () => {
                         type="button"
                         key={opt}
                         onClick={() => setCuisineStyle(opt)}
-                        className={`w-full p-4 text-left border transition-all duration-300 flex items-center justify-between ${
+                        className={`w-full p-4 text-left border transition-all duration-300 flex items-center justify-between rounded-xs ${
                           cuisineStyle === opt
-                            ? 'border-[#12291D] bg-[#12291D] text-[#FAF7F0] font-semibold'
-                            : 'border-[#E2D9C5] bg-[#F3ECE1]/60 text-[#1C1E21] hover:border-[#12291D]'
+                            ? 'border-[#0B261C] bg-[#0B261C] text-[#F5F0E6] font-semibold'
+                            : 'border-[#151513]/15 bg-[#E8DDC9]/40 text-[#151513] hover:border-[#0B261C]'
                         }`}
                       >
                         <span className="text-sm font-serif">{opt}</span>
-                        {cuisineStyle === opt && <Check className="w-4 h-4 text-[#FAF7F0]" />}
+                        {cuisineStyle === opt && <Check className="w-4 h-4 text-[#F5F0E6]" />}
                       </button>
                     ))}
                   </div>
@@ -276,7 +275,7 @@ export const EnquiryModal: React.FC = () => {
               {/* Step 5: Services */}
               {step === 5 && (
                 <div className="space-y-4 animate-fade-in">
-                  <h3 className="text-xs font-sans font-semibold text-[#9E4731] uppercase tracking-wider">
+                  <h3 className="text-xs font-sans font-semibold text-[#A88A4A] uppercase tracking-wider">
                     Select required catering services (Select all that apply):
                   </h3>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -287,19 +286,19 @@ export const EnquiryModal: React.FC = () => {
                           type="button"
                           key={opt}
                           onClick={() => toggleService(opt)}
-                          className={`p-3.5 text-left border transition-all duration-300 flex items-center justify-between ${
+                          className={`p-3.5 text-left border transition-all duration-300 flex items-center justify-between rounded-xs ${
                             isSelected
-                              ? 'border-[#12291D] bg-[#12291D] text-[#FAF7F0]'
-                              : 'border-[#E2D9C5] bg-[#F3ECE1]/60 text-[#1C1E21] hover:border-[#12291D]'
+                              ? 'border-[#0B261C] bg-[#0B261C] text-[#F5F0E6]'
+                              : 'border-[#151513]/15 bg-[#E8DDC9]/40 text-[#151513] hover:border-[#0B261C]'
                           }`}
                         >
                           <span className="text-xs font-sans">{opt}</span>
                           <div
-                            className={`w-4 h-4 border flex items-center justify-center ${
-                              isSelected ? 'border-[#FAF7F0] bg-[#FAF7F0]' : 'border-[#999]'
+                            className={`w-4 h-4 border flex items-center justify-center rounded-xs ${
+                              isSelected ? 'border-[#F5F0E6] bg-[#F5F0E6]' : 'border-[#999]'
                             }`}
                           >
-                            {isSelected && <Check className="w-3 h-3 text-[#12291D]" />}
+                            {isSelected && <Check className="w-3 h-3 text-[#0B261C]" />}
                           </div>
                         </button>
                       );
@@ -312,15 +311,15 @@ export const EnquiryModal: React.FC = () => {
               {step === 6 && (
                 <div className="space-y-6 animate-fade-in">
                   {selectedItems.length > 0 && (
-                    <div className="p-4 bg-[#F3ECE1] border border-[#E2D9C5] space-y-2">
-                      <h4 className="text-xs font-sans font-semibold text-[#9E4731] uppercase tracking-wider flex items-center justify-between">
+                    <div className="p-4 bg-[#E8DDC9]/50 border border-[#151513]/15 space-y-2 rounded-xs">
+                      <h4 className="text-xs font-sans font-semibold text-[#A88A4A] uppercase tracking-wider flex items-center justify-between">
                         <span>Selected Menu Items ({selectedItems.length})</span>
                       </h4>
                       <div className="flex flex-wrap gap-2 max-h-28 overflow-y-auto pt-1">
                         {selectedItems.map((item) => (
                           <span
                             key={item.id}
-                            className="text-[11px] bg-[#FAF7F0] text-[#1C1E21] border border-[#E2D9C5] px-2.5 py-1 flex items-center"
+                            className="text-[11px] bg-[#F5F0E6] text-[#151513] border border-[#151513]/15 px-2.5 py-1 flex items-center rounded-xs"
                           >
                             {item.name}
                             <button
@@ -339,7 +338,7 @@ export const EnquiryModal: React.FC = () => {
                   {/* Contact Fields */}
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-xs font-semibold text-[#1C1E21]/80 uppercase tracking-wider mb-1">
+                      <label className="block text-xs font-semibold text-[#151513]/80 uppercase tracking-wider mb-1">
                         Your Full Name *
                       </label>
                       <input
@@ -348,11 +347,11 @@ export const EnquiryModal: React.FC = () => {
                         value={fullName}
                         onChange={(e) => setFullName(e.target.value)}
                         placeholder="e.g. Srimannarayana Rao"
-                        className="w-full bg-[#FAF7F0] border border-[#E2D9C5] text-[#1C1E21] p-3 text-sm focus:border-[#12291D] focus:outline-none"
+                        className="w-full bg-[#F5F0E6] border border-[#151513]/15 text-[#151513] p-3 text-sm focus:border-[#0B261C] focus:outline-none rounded-xs"
                       />
                     </div>
                     <div>
-                      <label className="block text-xs font-semibold text-[#1C1E21]/80 uppercase tracking-wider mb-1">
+                      <label className="block text-xs font-semibold text-[#151513]/80 uppercase tracking-wider mb-1">
                         Phone Number *
                       </label>
                       <input
@@ -361,11 +360,11 @@ export const EnquiryModal: React.FC = () => {
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
                         placeholder="+91 98765 43210"
-                        className="w-full bg-[#FAF7F0] border border-[#E2D9C5] text-[#1C1E21] p-3 text-sm focus:border-[#12291D] focus:outline-none"
+                        className="w-full bg-[#F5F0E6] border border-[#151513]/15 text-[#151513] p-3 text-sm focus:border-[#0B261C] focus:outline-none rounded-xs"
                       />
                     </div>
                     <div>
-                      <label className="block text-xs font-semibold text-[#1C1E21]/80 uppercase tracking-wider mb-1">
+                      <label className="block text-xs font-semibold text-[#151513]/80 uppercase tracking-wider mb-1">
                         Email Address
                       </label>
                       <input
@@ -373,11 +372,11 @@ export const EnquiryModal: React.FC = () => {
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="name@example.com"
-                        className="w-full bg-[#FAF7F0] border border-[#E2D9C5] text-[#1C1E21] p-3 text-sm focus:border-[#12291D] focus:outline-none"
+                        className="w-full bg-[#F5F0E6] border border-[#151513]/15 text-[#151513] p-3 text-sm focus:border-[#0B261C] focus:outline-none rounded-xs"
                       />
                     </div>
                     <div>
-                      <label className="block text-xs font-semibold text-[#1C1E21]/80 uppercase tracking-wider mb-1">
+                      <label className="block text-xs font-semibold text-[#151513]/80 uppercase tracking-wider mb-1">
                         Venue / Area in Hyderabad
                       </label>
                       <input
@@ -385,7 +384,7 @@ export const EnquiryModal: React.FC = () => {
                         value={venue}
                         onChange={(e) => setVenue(e.target.value)}
                         placeholder="e.g. Jubilee Hills, Shamshabad"
-                        className="w-full bg-[#FAF7F0] border border-[#E2D9C5] text-[#1C1E21] p-3 text-sm focus:border-[#12291D] focus:outline-none"
+                        className="w-full bg-[#F5F0E6] border border-[#151513]/15 text-[#151513] p-3 text-sm focus:border-[#0B261C] focus:outline-none rounded-xs"
                       />
                     </div>
                   </div>
@@ -393,12 +392,12 @@ export const EnquiryModal: React.FC = () => {
               )}
 
               {/* Bottom Buttons */}
-              <div className="flex items-center justify-between pt-8 border-t border-[#E2D9C5] mt-6">
+              <div className="flex items-center justify-between pt-8 border-t border-[#151513]/15 mt-6">
                 {step > 1 ? (
                   <button
                     type="button"
                     onClick={handlePrev}
-                    className="flex items-center text-xs font-sans font-semibold tracking-wider text-[#1C1E21]/70 hover:text-[#12291D] uppercase py-2 px-3"
+                    className="flex items-center text-xs font-sans font-semibold tracking-wider text-[#151513]/70 hover:text-[#0B261C] uppercase py-2 px-3"
                   >
                     <ArrowLeft className="w-4 h-4 mr-1.5" />
                     BACK
@@ -411,7 +410,7 @@ export const EnquiryModal: React.FC = () => {
                   <button
                     type="button"
                     onClick={handleNext}
-                    className="bg-[#12291D] hover:bg-[#193828] text-[#FAF7F0] font-semibold text-xs tracking-widest uppercase py-3.5 px-6 flex items-center transition-colors"
+                    className="bg-[#0B261C] hover:bg-[#123A2B] text-[#F5F0E6] font-semibold text-xs tracking-widest uppercase py-3.5 px-6 flex items-center transition-colors rounded-xs border border-[#A88A4A]/40"
                   >
                     <span>NEXT STEP</span>
                     <ArrowRight className="w-4 h-4 ml-2" />
@@ -419,7 +418,7 @@ export const EnquiryModal: React.FC = () => {
                 ) : (
                   <button
                     type="submit"
-                    className="bg-[#12291D] hover:bg-[#193828] text-[#FAF7F0] font-semibold text-xs tracking-widest uppercase py-3.5 px-8 flex items-center shadow-md transition-colors"
+                    className="bg-[#0B261C] hover:bg-[#123A2B] text-[#F5F0E6] font-semibold text-xs tracking-widest uppercase py-3.5 px-8 flex items-center shadow-md transition-colors rounded-xs border border-[#A88A4A]/40"
                   >
                     <span>CREATE MY MENU</span>
                   </button>
