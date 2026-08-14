@@ -2,15 +2,16 @@ export interface MenuItem {
   id: string;
   name: string;
   teluguName?: string;
-  cuisine: 'hyderabadi' | 'telangana' | 'telugu-feast' | 'modern' | 'dessert' | 'beverage';
-  course: 'welcome' | 'starter' | 'main' | 'side' | 'rice' | 'bread' | 'dessert' | 'live';
+  cuisine?: string;
+  course?: string;
+  category?: string;
   diet: 'veg' | 'non-veg';
-  description: string;
-  tags: string[];
-  image: string;
+  description?: string;
+  tags?: string[];
+  image?: string;
   isSignature?: boolean;
   isSeasonal?: boolean;
-  occasions: string[];
+  occasions?: string[];
 }
 
 export interface FeastMenu {

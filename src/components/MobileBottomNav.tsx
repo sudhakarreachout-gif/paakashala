@@ -1,5 +1,6 @@
 import React from 'react';
-import { Phone, MessageCircle, Calendar } from 'lucide-react';
+import { Phone, MessageCircle, ArrowRight } from 'lucide-react';
+import { motion } from 'framer-motion';
 import { useEnquiry } from '../context/EnquiryContext';
 
 export const MobileBottomNav: React.FC = () => {
@@ -14,42 +15,66 @@ export const MobileBottomNav: React.FC = () => {
   };
 
   return (
-    <div className="fixed bottom-0 left-0 right-0 z-40 lg:hidden bg-[#FAF7F0]/95 backdrop-blur-md border-t border-[#161311]/15 py-2 px-4 pb-[calc(0.5rem+env(safe-area-inset-bottom))] shadow-xl">
-      <div className="grid grid-cols-3 gap-2 text-center">
-        {/* Call Now */}
-        <a
-          href="tel:+919876543210"
-          className="flex flex-col items-center justify-center py-2 px-2 bg-[#F4EFE4] text-[#161311] border border-[#161311]/15 transition-colors rounded-xs"
-        >
-          <Phone className="w-4 h-4 text-[#A88952] mb-1" />
-          <span className="text-[10px] font-sans font-semibold tracking-wider uppercase">CALL NOW</span>
-        </a>
+    <motion.div
+      initial={{ y: 12, opacity: 0 }}
+      animate={{ y: 0, opacity: 1 }}
+      transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+      className="fixed bottom-4 left-3.5 right-3.5 z-40 lg:hidden mb-[env(safe-area-inset-bottom)]"
+    >
+      {/* Floating Royal Concierge Architectural Rail Surface */}
+      <div className="bg-[#061A13]/95 backdrop-blur-lg border border-[#A88A4A]/35 rounded-xs shadow-2xl p-1.5 flex items-center justify-between">
+        
+        {/* Secondary Utilities (Call & WhatsApp) */}
+        <div className="flex items-center space-x-1 sm:space-x-2">
+          {/* Call */}
+          <a
+            href="tel:+919876543210"
+            className="flex items-center space-x-1.5 px-2 py-1.5 sm:px-2.5 sm:py-2 text-[#F5F0E6]/85 hover:text-[#F5F0E6] transition-colors rounded-xs active:bg-[#0B261C]"
+            aria-label="Call Paakashala Direct"
+          >
+            <Phone className="w-3.5 h-3.5 text-[#A88A4A] shrink-0" />
+            <span className="text-[9px] font-sans font-medium tracking-[0.16em] uppercase text-[#F5F0E6]/90">
+              CALL
+            </span>
+          </a>
 
-        {/* WhatsApp */}
-        <a
-          href={getWhatsAppLink()}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="flex flex-col items-center justify-center py-2 px-2 bg-[#102A1D] text-[#F4EFE4] border border-[#102A1D] transition-colors rounded-xs"
-        >
-          <MessageCircle className="w-4 h-4 mb-1 fill-current text-[#25D366]" />
-          <span className="text-[10px] font-sans font-semibold tracking-wider uppercase">WHATSAPP</span>
-        </a>
+          {/* Hairline Divider */}
+          <div className="h-3.5 w-px bg-[#A88A4A]/25 shrink-0" />
 
-        {/* Enquire */}
+          {/* WhatsApp */}
+          <a
+            href={getWhatsAppLink()}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center space-x-1.5 px-2 py-1.5 sm:px-2.5 sm:py-2 text-[#F5F0E6]/85 hover:text-[#F5F0E6] transition-colors rounded-xs active:bg-[#0B261C]"
+            aria-label="Chat on WhatsApp"
+          >
+            <MessageCircle className="w-3.5 h-3.5 text-[#25D366] fill-current shrink-0" />
+            <span className="text-[9px] font-sans font-medium tracking-[0.16em] uppercase text-[#F5F0E6]/90">
+              WHATSAPP
+            </span>
+          </a>
+        </div>
+
+        {/* Quiet Deccani Micro-Brass Divider Accent */}
+        <span className="text-[8px] text-[#A88A4A]/40 select-none hidden sm:inline">◆</span>
+
+        {/* Primary Hero Conversion CTA ("PLAN YOUR FEAST →") */}
         <button
           onClick={() => openEnquiryModal()}
-          className="flex flex-col items-center justify-center py-2 px-2 bg-[#A88952] text-[#111315] font-semibold transition-colors relative rounded-xs"
+          className="group relative flex items-center space-x-1.5 bg-[#A88A4A] hover:bg-[#B77A25] text-[#151513] font-semibold px-3.5 sm:px-4 py-2 text-[9px] font-sans tracking-[0.16em] uppercase transition-all duration-300 rounded-xs border border-[#A88A4A] shadow-md shrink-0 active:scale-[0.98]"
         >
-          <Calendar className="w-4 h-4 mb-1" />
-          <span className="text-[10px] font-sans tracking-wider uppercase">ENQUIRE</span>
+          <span>PLAN YOUR FEAST</span>
+          <ArrowRight className="w-3.5 h-3.5 text-[#151513] group-hover:translate-x-1 transition-transform duration-300" />
+          
           {selectedItems.length > 0 && (
-            <span className="absolute -top-1 -right-1 bg-[#102A1D] text-[#F4EFE4] text-[9px] w-4 h-4 rounded-full flex items-center justify-center font-bold">
+            <span className="absolute -top-1.5 -right-1 bg-[#061A13] text-[#F5F0E6] border border-[#A88A4A] text-[8px] w-4 h-4 rounded-full flex items-center justify-center font-bold">
               {selectedItems.length}
             </span>
           )}
         </button>
+
       </div>
-    </div>
+    </motion.div>
   );
 };
